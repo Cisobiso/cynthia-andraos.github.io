@@ -875,3 +875,38 @@ summary:focus-visible, select:focus-visible, .bi-table-wrap:focus-visible { outl
 @media (min-width: 640px) {
   .bi-filters { grid-template-columns: minmax(8rem, 11rem) minmax(8rem, 11rem) auto; align-items: end; }
 }
+
+/* Campaign case: show the work before explaining the shared brand choice. */
+.campaign-lead { margin-bottom: 1.15rem; }
+.campaign-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.campaign-card {
+  min-width: 0; min-height: 100%; display: grid; grid-template-rows: auto 1fr;
+  border: 1px solid #554363; border-radius: 1rem; background: #1d1825;
+}
+.campaign-art {
+  display: grid; place-items: center; padding: 1rem; border-radius: .95rem .95rem 0 0;
+  background: #231b26; min-width: 0; min-height: 13rem;
+}
+.campaign-art-winter { background: #1c222d; }
+.campaign-art img { display: block; width: 100%; max-height: 21rem; object-fit: contain; }
+.campaign-caption { min-width: 0; padding: 1rem 1.15rem .65rem; }
+.campaign-caption h3 { font-size: 1.65rem; margin-block: .2rem .35rem; }
+.campaign-caption p:not(.eyebrow), .campaign-brand { color: var(--text-muted); }
+.campaign-caption a { margin-top: .3rem; gap: .35rem; }
+.campaign-brand {
+  display: grid; grid-template-columns: minmax(4rem, 7rem) minmax(0, 1fr);
+  align-items: center; gap: 1rem; margin-top: 1rem; border: 1px solid #554363;
+  border-radius: .85rem; padding: 1rem 1.15rem;
+}
+.campaign-brand img { display: block; width: 100%; max-height: 4.5rem; object-fit: contain; }
+.campaign-brand strong { color: var(--text-light); }
+@media (max-width: 660px) {
+  .campaign-grid { grid-template-columns: minmax(0, 1fr); }
+  .campaign-art { min-height: 0; }
+}
+
+@media (min-width: 661px) {
+  .campaign-art { height: clamp(14rem, 27vw, 22rem); }
+  .campaign-art img { max-height: 100%; }
+}
+.campaign-art img { height: auto; }
