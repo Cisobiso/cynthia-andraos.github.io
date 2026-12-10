@@ -1,27 +1,62 @@
-<link rel="stylesheet" href="./styles.css" />
-
-<section class="projects" id="glimmer-gallery">
-  <div class="section-head">
-    <p class="section-kicker">Glimmer</p>
-    <h2>Skärmar (Figma-prototyp)</h2>
-    <p class="section-sub">
-      Scrolla i sidled för att se fler vyer.
-    </p>
-  </div>
-
-  <div class="slider" aria-label="Glimmer mockups">
-    <div class="slider-track">
-      <!-- Byt filnamn till dina riktiga -->
-      <img src="images/glimmer/sign-in.png" alt="Glimmer – skärm 1" />
-      <img src="images/glimmer/create-account.png" alt="Glimmer – skärm 2" />
-      <img src="images/glimmer/forgot-password.png" alt="Glimmer – skärm 3" />
-      <img src="images/glimmer/home.png" alt="Glimmer – skärm 4" />
-      <img src="images/glimmer/crisis-information.png" alt="Glimmer - skärm 5" />
-      <img src="images/glimmer/community.png" alt="Glimmer - skärm 6" />
-      <img src="images/glimmer/track-a-glimmer.png" alt="Glimmer - skärm 7" />
-      <img src="images/glimmer/share.png" alt="Glimmer - skärm 8" />
-      <img src="images/glimmer/profile.png" alt="Glimmer - skräm 9" />
-      <img src="images/glimmer/my-glimmer.png" alt="Glimmer - skärm 10" />
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glimmer: från skiss till UX-prototyp | Cynthia Andraos</title>
+  <meta name="description" content="Se hur Cynthia tog fram och utvärderade en Figma-prototyp för Glimmer." />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Hoppa till innehållet</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Huvudnavigation">
+      <a class="wordmark" href="index.html">Cynthia Andraos</a>
+      <ul><li><a href="index.html#projects">Alla projekt</a></li><li><a href="index.html#contact">Kontakt</a></li></ul>
+    </nav>
+  </header>
+  <main class="case-main" id="main" tabindex="-1">
+    <a class="text-action" href="index.html#projects">← Alla projekt</a>
+    <div class="case-intro">
+      <p class="eyebrow">UX-design · Skolprojekt</p>
+      <h1>Glimmer</h1>
+      <p>En digital prototyp för en social plattform som uppmärksammar positiva vardagsögonblick.</p>
     </div>
-  </div>
-</section>
+    <dl class="case-facts">
+      <div><dt>Min roll</dt><dd>UX/UI-design och prototyp</dd></div>
+      <div><dt>Verktyg</dt><dd>Skisser, pappersprototyper och Figma</dd></div>
+      <div><dt>Leverans</dt><dd>Interaktiv prototyp och heuristisk utvärdering</dd></div>
+    </dl>
+    <section class="case-section">
+      <h2>Från koncept till prototyp</h2>
+      <p>Jag tog fram koncept, målgrupp och krav innan jag skissade på flödet. Pappersprototyperna utvecklades vidare till en interaktiv prototyp i Figma. Jag avslutade projektet med en heuristisk utvärdering.</p>
+    </section>
+    <section class="case-section">
+      <h2>Tre steg i huvudflödet</h2>
+      <p>Startsidan ger en ingång till flödet. Därefter kan användaren registrera ett glimmer och hitta det igen under Mina glimmers.</p>
+      <div class="case-gallery glimmer-gallery">
+        <figure><img src="images/glimmer/home.png" alt="Glimmers startsida" loading="lazy" decoding="async" /><figcaption>1. Börja på startsidan</figcaption></figure>
+        <figure><img src="images/glimmer/track-a-glimmer.png" alt="Formuläret för att registrera ett glimmer" loading="lazy" decoding="async" /><figcaption>2. Registrera ett glimmer</figcaption></figure>
+        <figure><img src="images/glimmer/my-glimmer.png" alt="Vyn för sparade glimmers" loading="lazy" decoding="async" /><figcaption>3. Hitta det under Mina glimmers</figcaption></figure>
+      </div>
+    </section>
+    <section class="case-section">
+      <details>
+      <summary>Visa fler vyer från prototypen</summary>
+      <div class="case-gallery glimmer-gallery">
+      <figure><img src="images/glimmer/sign-in.png" alt="Glimmer: logga in" loading="lazy" decoding="async" /><figcaption>Logga in</figcaption></figure>
+      <figure><img src="images/glimmer/create-account.png" alt="Glimmer: skapa konto" loading="lazy" decoding="async" /><figcaption>Skapa konto</figcaption></figure>
+      <figure><img src="images/glimmer/forgot-password.png" alt="Glimmer: återställ lösenord" loading="lazy" decoding="async" /><figcaption>Återställ lösenord</figcaption></figure>
+      <figure><img src="images/glimmer/crisis-information.png" alt="Glimmer: krisinformation" loading="lazy" decoding="async" /><figcaption>Krisinformation</figcaption></figure>
+      <figure><img src="images/glimmer/community.png" alt="Glimmer: community" loading="lazy" decoding="async" /><figcaption>Community</figcaption></figure>
+      <figure><img src="images/glimmer/share.png" alt="Glimmer: dela ett glimmer" loading="lazy" decoding="async" /><figcaption>Dela ett glimmer</figcaption></figure>
+      <figure><img src="images/glimmer/profile.png" alt="Glimmer: profil" loading="lazy" decoding="async" /><figcaption>Profil</figcaption></figure>
+      </div>
+      </details>
+    </section>
+    <a class="text-action" href="obscurius.html">Nästa projekt: Obscurius →</a>
+  </main>
+  <footer class="footer"><p>© Cynthia Andraos</p></footer>
+</body>
+</html>

@@ -1,68 +1,47 @@
-<link rel="stylesheet" href="./styles.css" />
-
-<main>
-  <section class="projects" id="obscurius-case">
-    <div class="section-head">
-      <p class="section-kicker">Case</p>
-      <h2>Obscurius – säsongskampanj</h2>
-      <p class="section-sub">
-        Kampanjmaterial för sommar- och vintersäsong för en kamerabutik riktad
-        till professionella fotografer och avancerade amatörer.
-      </p>
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Obscurius: två säsongskampanjer | Cynthia Andraos</title>
+  <meta name="description" content="Se Cynthias säsongskampanjer för Obscurius: ett Instagram-inlägg och en digital banner." />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Hoppa till innehållet</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Huvudnavigation">
+      <a class="wordmark" href="index.html">Cynthia Andraos</a>
+      <ul><li><a href="index.html#projects">Alla projekt</a></li><li><a href="index.html#contact">Kontakt</a></li></ul>
+    </nav>
+  </header>
+  <main class="case-main" id="main" tabindex="-1">
+    <a class="text-action" href="index.html#projects">← Alla projekt</a>
+    <div class="case-intro">
+      <p class="eyebrow">Informationsdesign · Skolprojekt</p>
+      <h1>Obscurius</h1>
+      <p>Två säsongskampanjer för ett kameraföretag som vänder sig till professionella fotografer och avancerade amatörer.</p>
     </div>
-
-    <!-- Meta (som på framsidan) -->
-    <article class="project-card">
-      <div class="project-tag">Informationsdesign</div>
-
-      <ul class="project-meta">
-        <li><span>Typ:</span> Skolprojekt</li>
-        <li><span>Roll:</span> Grafisk formgivare & informationsdesigner</li>
-        <li><span>Verktyg:</span> Figma / Adobe Illustrator</li>
-        <li><span>Leverans:</span> Instagram-inlägg + digital banner</li>
-      </ul>
-
-      <p>
-        Obscurius riktar sig till professionella fotografer och avancerade
-        amatörer (30–65 år) med höga krav på expertis, service och premiumkänsla.
-        Projektet tog fram material som bygger på varumärket “Från experter till
-        experter” med två säsongsuttryck: sommar och vinter.
-      </p>
-
-      <a class="project-link" href="index.html#projects">← Tillbaka till projekt</a>
-    </article>
-
-    <!-- Bilder i samma “kort”-känsla -->
-    <div class="projects-grid">
-      <article class="project-card">
-        <h3>Logotyp</h3>
-        <div class="project-thumb project-thumb-logo">
-          <img
-            src="images/obscurius/obscurius-cover.png"
-            alt="Obscurius cover"
-          />
-        </div>
-      </article>
-
-      <article class="project-card">
-        <h3>Sommarkampanj</h3>
-        <div class="project-thumb">
-          <img
-            src="images/obscurius/obscurius-summer.png"
-            alt="Sommarkampanj – Instagram-inlägg"
-          />
-        </div>
-      </article>
-
-      <article class="project-card">
-        <h3>Vinterkampanj</h3>
-        <div class="project-thumb">
-          <img
-            src="images/obscurius/obscurius-winter.jpg"
-            alt="Vinterkampanj – digital banner"
-          />
-        </div>
-      </article>
-    </div>
-  </section>
-</main>
+    <dl class="case-facts">
+      <div><dt>Min roll</dt><dd>Grafisk form och informationsdesign</dd></div>
+      <div><dt>Verktyg</dt><dd>Figma och Adobe Illustrator</dd></div>
+      <div><dt>Leverans</dt><dd>Instagram-inlägg och digital banner</dd></div>
+    </dl>
+    <section class="case-section">
+      <h2>Samma avsändare, två uttryck</h2>
+      <p>Jag utgick från varumärkets ”Från experter till experter” och anpassade färgpalett och bildval till sommarens värme och det nordiska vinterljuset. Sommarversionen togs fram för Instagram, vinterversionen som digital banner.</p>
+    </section>
+    <section class="case-section">
+      <h2>Kampanjmaterial</h2>
+      <div class="case-gallery obscurius-gallery">
+        <figure><img src="images/obscurius/obscurius-cover.png" alt="Obscurius logotyp" loading="lazy" decoding="async" /><figcaption>Logotyp</figcaption></figure>
+        <figure><img src="images/obscurius/obscurius-summer.png" alt="Obscurius sommarkampanj för Instagram" loading="lazy" decoding="async" /><figcaption>Sommar · Instagram</figcaption></figure>
+        <figure><img src="images/obscurius/obscurius-winter.jpg" alt="Obscurius digitala banner för vintersäsongen" loading="lazy" decoding="async" /><figcaption>Vinter · Digital banner</figcaption></figure>
+      </div>
+    </section>
+    <a class="text-action" href="glimmer.html">Se även Glimmer →</a>
+  </main>
+  <footer class="footer"><p>© Cynthia Andraos</p></footer>
+</body>
+</html>

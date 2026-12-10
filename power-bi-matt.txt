@@ -1,0 +1,16 @@
+FÖRSLAG PÅ DAX-MÅTT (inte verifierade i Power BI Desktop)
+Importera CSV som tabellen Arenden. Ställ Inkommet, Malfrist och Avslutat som datum.
+Avstämningen är 30 november 2026. Ej avslutade ärenden har blankt Avslutat.
+
+Öppna ärenden =
+COALESCE(CALCULATE(COUNTROWS(Arenden), Arenden[Avslutat] = BLANK()), 0)
+
+Försenade öppna =
+VAR Snapshot = DATE(2026, 11, 30)
+RETURN COALESCE(CALCULATE(COUNTROWS(Arenden), Arenden[Avslutat] = BLANK(), NOT ISBLANK(Arenden[Malfrist]), Arenden[Malfrist] < Snapshot), 0)
+
+Andel försenade =
+DIVIDE([Försenade öppna], [Öppna ärenden])
+
+Förslag på rapport: tre måttkort, filter för Omrade och Typ,
+samt en tabell med Arende, Omrade, Typ och Malfrist för försenade öppna ärenden.

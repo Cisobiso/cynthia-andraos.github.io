@@ -2,45 +2,130 @@
 <html lang="sv">
 <head>
   <meta charset="UTF-8" />
-  <title>Cynthia – Portfolio</title>
+  <title>Cynthia Andraos | Informationsdesign, UX och frontend</title>
+  <meta name="description" content="Utvalda projekt inom informationsdesign, grafisk form och UX av Cynthia Andraos. Se Glimmer och Obscurius." />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="styles.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-  <nav class="nav">
-    <div class="logo">Cynthia Andraos</div>
+  <a class="skip-link" href="#main">Hoppa till innehållet</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Huvudnavigation">
+      <a class="wordmark" href="#hero">Cynthia Andraos</a>
+      <ul>
+        <li><a href="#projects">Projekt</a></li>
+        <li><a href="#about">Om mig</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <button class="nav-toggle" aria-label="Öppna meny">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-    <ul class="nav-links">
-      <li><a href="#hero">Hem</a></li>
-      <li><a href="#about">Om mig</a></li>
-      <li><a href="#projects">Projekt</a></li>
-      <li><a href="#contact">Kontakt</a></li>
-    </ul>
-  </nav>
-</header>
-
-  <main>
+  <main id="main" tabindex="-1">
     <section id="hero" class="hero">
-  <h1>Grafisk design & webbutveckling</h1>
+      <p class="eyebrow">Informationsdesign · UX · frontend</p>
+      <h1>Design som gör det lättare att förstå.</h1>
+      <p>Jag är Cynthia Andraos. Jag kombinerar informationsdesign, UX och frontend för att göra digitala tjänster lättare att förstå och använda. Här visar jag hur jag tänker, vad jag har gjort själv och hur jag har utvärderat mina lösningar.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">Se utvalda projekt</a>
+        <a href="#contact" class="text-action">Kontakta mig</a>
+      </div>
+    </section>
+
+
+
+
+ <section id="projects" class="section projects">
+  <div class="section-header">
+    <h2>Utvalda projekt</h2>
+    <p>En mix av informationsdesign, grafisk form och webbutveckling.</p>
+  </div>
+
+  <div class="projects-grid">
+    <!-- PROJEKT 2 -->
+    <article class="project-card">
+  <div class="project-thumb project-thumb-logo">
+  <img
+  src="images/glimmer/glimmer-cover.png"
+  alt="Omslagsbild för Glimmer" loading="lazy" decoding="async"/>
+</div>
+
+  <div class="project-tag">UX-design</div>
+
+  <h3>Glimmer – social plattform för positivitet</h3>
+
+      <ul class="project-meta">
+        <li><span>Typ:</span> Skolprojekt - Komplett designprocess</li>
+        <li><span>Roll:</span> UX-designer, UI-designer & prototypare</li>
+        <li><span>Verktyg:</span> Skissning, Figma</li>
+      </ul>
+
+       <p>Hur kan en social app göra det lättare att uppmärksamma positiva vardagsögonblick? Jag tog Glimmer från koncept och pappersskisser till en interaktiv Figma-prototyp och avslutade med en heuristisk utvärdering.</p>
+
+      <a class="project-link" href="glimmer.html">Se designprocessen <span aria-hidden="true">→</span></a>
+
+    </article>
+
+    <!-- PROJEKT 1 -->
+   <article class="project-card">
+  <div class="project-thumb project-thumb-obscurius">
+    <img
+    src="images/obscurius/obscurius-cover.png"
+    alt="Obscurius logotyp" loading="lazy" decoding="async"
+  />
+  </div>
+
+  <div class="project-tag">Informationsdesign</div>
+
+  <h3>Obscurius – säsongskampanjer för sociala medier</h3>
+
+
+  <ul class="project-meta">
+    <li><span>Typ:</span> Skolprojekt – grafisk informationsdesign & kampanjmaterial</li>
+    <li><span>Roll:</span> Grafisk formgivare & informationsdesigner</li>
+    <li><span>Verktyg:</span> Figma, Adobe Illustrator</li>
+  </ul>
+
+  <p>Två säsonger, samma avsändare. Jag tog fram ett Instagram-inlägg för sommaren och en digital vinterbanner för ett kameraföretag. Se hur färg och bildval förändras mellan kampanjerna.</p>
+
+  <a class="project-link" href="obscurius.html">Se kampanjerna <span aria-hidden="true">→</span></a>
+
+</article>
+
+
+    <article class="project-card">
+      <div class="project-thumb bi-thumb" aria-hidden="true"><span>BI / 01</span><i></i><i></i><i></i><i></i></div>
+      <div class="project-tag">Fiktivt Power BI-case</div>
+      <h3>Var fastnar felanmälningarna?</h3>
+      <p>En rapportprototyp med syntetiska data som hjälper en förvaltare att hitta försenade ärenden och välja vad som ska prioriteras.</p>
+      <a class="project-link" href="power-bi.html">Se rapportprototypen <span aria-hidden="true">→</span></a>
+    </article>
+   <!-- PROJEKT 3 -->
+<article class="project-card project-card-soon">
+  <div class="project-thumb project-thumb-reclaim"></div>
+
+  <div class="project-tag">UX-design</div>
+
+  <h3>Reclaim</h3>
+
+  <ul class="project-meta">
+    <li><span>Typ:</span> Pågående projekt</li>
+    <li><span>Roll:</span> UX/UI-design</li>
+    <li><span>Verktyg:</span> Figma</li>
+  </ul>
+
   <p>
-    Jag skapar visuella och digitala lösningar där form, funktion och
-    användarupplevelse samverkar.
-    Med bakgrund inom informationsdesign och webbutveckling arbetar jag
-    konceptuellt, strukturerat och användarcentrerat.
+    Ett pågående projekt där jag arbetar med koncept, krav, prototyp och interaktion.
+    Case och resultat publiceras när projektet är klart.
   </p>
-  <a href="#projects" class="btn-primary">Se mina projekt</a>
+
+  <p class="project-status">Case under arbete</p>
+
+</article>
+  </div>
 </section>
 
-
-    <section id="about" class="section about fade-in">
+<section id="about" class="section about">
   <div class="about-inner">
     <div class="about-text">
       <h2>Om mig</h2>
@@ -85,111 +170,17 @@
   </div>
 </section>
 
- <section id="projects" class="section projects fade-in">
-  <div class="section-header">
-    <h2>Mina projekt</h2>
-    <p>En mix av informationsdesign, grafisk form och webbutveckling.</p>
-  </div>
-
-  <div class="projects-grid">
-    <!-- PROJEKT 1 -->
-   <article class="project-card fade-in">
-  <div class="project-thumb project-thumb-obscurius">
-    <img
-    src="images/obscurius/obscurius-cover.png"
-    alt="obscurius logotyp"
-  />
-  </div>
-
-  <div class="project-tag">Informationsdesign</div>
-
-  <h3>Obscurius – säsongskampanjer för sociala medier</h3>
 
 
-  <ul class="project-meta">
-    <li><span>Typ:</span> Skolprojekt – grafisk informationsdesign & kampanjmaterial</li>
-    <li><span>Roll:</span> Grafisk formgivare & informationsdesigner</li>
-    <li><span>Verktyg:</span> Figma, Adobe Illustrator</li>
-  </ul>
-
-  <p>
-    Ett informationsdesignprojekt för kameraföretaget Obscurius där jag tog fram både en 
-    sommarkampanj för Instagram och en vintersäsongskampanj med digital reklambanner. 
-    Arbetet omfattade grafisk profil, färgpalett, bildval och kanal-anpassning för att 
-    lyfta företagets expertis och målgruppens höga krav. Designen utformades för att 
-    förmedla säsongernas känsla – från sommarens värme till det nordiska vinterljuset.
-  </p>
-
-  <a class="project-link" href="obscurius.html">Visa case →</a>
-
-</article>
-
-
-    <!-- PROJEKT 2 -->
-    <article class="project-card fade-in">
-  <div class="project-thumb project-thumb-logo">
-  <img 
-  src="images/glimmer/glimmer-cover.png"
-  alt="glimmer-cover"/>
-</div>
-
-  <div class="project-tag">UX-design</div>
-
-  <h3>Glimmer – social plattform för positivitet</h3>
-
-      <ul class="project-meta">
-        <li><span>Typ:</span> Skolprojekt - Komplett designprocess</li>
-        <li><span>Roll:</span> UX-designer, UI-designer & prototypare</li>
-        <li><span>Verktyg:</span> Skissning, Figma</li>
-      </ul>
-
-       <p>
-    Glimmer är en digital prototyp för en social plattform som lyfter positiva vardagsögonblick 
-    och skapar en tryggare digital miljö. Designprocessen omfattade konceptutveckling, målgrupp,
-    krav, skisser och pappersprototyper som vidareutvecklades till en interaktiv prototyp i Figma.
-    Projektet avslutades med en heuristisk utvärdering.
-  </p>
-
-      <a class="project-link" href="glimmer.html">Visa case →</a>
-
-    </article>
-
-   <!-- PROJEKT 3 -->
-<article class="project-card project-card-soon fade-in">
-  <div class="project-thumb project-thumb-reclaim"></div>
-
-  <div class="project-tag">UX-design</div>
-
-  <h3>Reclaim</h3>
-
-  <ul class="project-meta">
-    <li><span>Typ:</span> Pågående projekt</li>
-    <li><span>Roll:</span> UX/UI-design</li>
-    <li><span>Verktyg:</span> Figma</li>
-  </ul>
-
-  <p>
-    Ett pågående projekt där jag arbetar med koncept, krav, prototyp och interaktion. 
-    Case och resultat publiceras när projektet är klart.
-  </p>
-
-  <a class="project-link" href="reclaim.html">Kommer snart →</a>
-
-</article>
-  </div>
-</section>
-
-
-
-  <section id="contact" class="section contact fade-in">
+  <section id="contact" class="section contact">
   <div class="contact-inner">
     <div class="contact-text">
       <h2>Kontakt</h2>
       <p>
-        Hör gärna av dig om du vill veta mer om mina projekt, samarbeta eller bara prata design och webbutveckling.
+        Vill du veta mer om hur jag arbetar? Kontakta mig.
       </p>
       <p>
-        Jag är öppen för frilansuppdrag, jobbansökningar och kreativa samarbeten.
+        Jag är öppen för frilansuppdrag, nya jobb och kreativa samarbeten.
       </p>
     </div>
 
@@ -204,7 +195,7 @@
         <span class="contact-value">linkedin.com/in/cynthia-andraos-154070152</span>
       </a>
 
-      <a class="contact-item" href="https://www.instagram.com/stylingevents/?__d=1%3Futm_source%3Dig_embed" target="_blank" rel="noopener">
+      <a class="contact-item" href="https://www.instagram.com/stylingevents/" target="_blank" rel="noopener">
         <span class="contact-label">Instagram</span>
         <span class="contact-value">@stylingevents</span>
       </a>
@@ -215,9 +206,8 @@
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> Cynthia – Portfolio</p>
+    <p>© Cynthia Andraos</p>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Var fastnar felanmälningarna? | Cynthia Andraos</title>
+  <meta name="description" content="Fiktivt Power BI-case med syntetiska felanmälningar och interaktiv webbprototyp." />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Hoppa till innehållet</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Huvudnavigation">
+      <a class="wordmark" href="index.html">Cynthia Andraos</a>
+      <ul><li><a href="index.html#projects">Alla projekt</a></li><li><a href="index.html#contact">Kontakt</a></li></ul>
+    </nav>
+  </header>
+  <main class="case-main" id="main" tabindex="-1">
+    <a class="text-action" href="index.html#projects">← Alla projekt</a>
+    <div class="case-intro">
+      <p class="eyebrow">Dataanalys · Fiktivt Power BI-case</p>
+      <h1>Var fastnar felanmälningarna?</h1>
+      <p>En förvaltare behöver snabbt se vilka öppna ärenden som är försenade och vad som behöver tas om hand först. Här visas en interaktiv webbprototyp av en tänkt Power BI-rapport, med helt syntetiska data.</p>
+    </div>
+    <section class="case-section">
+      <h2>1. Se läget</h2>
+      <p>I hela urvalet finns 28 försenade öppna ärenden. Eken / vatten är den största kombinationen, med 4 ärenden. Det är en signal att undersöka först, inte ett bevis på orsaken till kön.</p>
+      <p id="demo-date">Avstämningsdatum: 30 november 2026.</p>
+      <div class="case-facts" id="bi-metrics" aria-live="polite">
+        <div><strong id="bi-open">30</strong><span>Öppna ärenden</span></div>
+        <div><strong id="bi-late">28</strong><span>Försenade öppna</span></div>
+        <div><strong id="bi-rate">93%</strong><span>Andel försenade av öppna</span></div>
+      </div>
+    </section>
+    <section class="case-section" aria-describedby="demo-date">
+      <h2>2. Prioritera ärendena</h2>
+      <p>Ett ärende räknas som försenat när det är öppet och målfristen har passerat. Listan visar de mest försenade först.</p>
+      <div class="bi-filters">
+        <label>Område <select id="bi-area"><option value="">Alla områden</option><option>Björken</option><option>Eken</option><option>Linden</option></select></label>
+        <label>Ärendetyp <select id="bi-type"><option value="">Alla typer</option><option>Värme</option><option>Vatten</option><option>El</option><option>Övrigt</option></select></label>
+      </div>
+      <p id="bi-empty" role="status" hidden>Inga försenade öppna ärenden i det här urvalet.</p>
+      <div class="bi-table-wrap" tabindex="0" role="region" aria-label="Prioriteringslista">
+        <table class="bi-table" id="bi-table">
+          <caption>Högst upp: längst efter målfristen</caption>
+          <thead><tr><th>Ärende</th><th>Område</th><th>Typ</th><th>Målfrist</th><th>Dagar sen</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <noscript><p>Aktivera JavaScript för att använda filtren, eller ladda ner datan nedan.</p></noscript>
+    </section>
+    <section class="case-section">
+      <h2>Så kan rapporten byggas i Power BI</h2>
+      <p>En rad per ärende. Datumkolumnerna används som datum, och tomt avslutsdatum betyder öppet vid avstämningen. Rapporten är avsedd för just det fasta avstämningsdatumet ovan.</p>
+      <a class="text-action" href="felanmalningar-syntetiska.csv" download>Ladda ner syntetiska data (CSV)</a> ·
+      <a class="text-action" href="power-bi-matt.txt">Se måttförslag (DAX)</a>
+    </section>
+    <a class="text-action" href="index.html#projects">← Alla projekt</a>
+  </main>
+  <footer class="footer"><p>© Cynthia Andraos</p></footer>
+  <script type="application/json" id="bi-data">[{"Arende":"FA-001","Omrade":"Björken","Typ":"Vatten","Inkommet":"2026-11-16","Malfrist":"2026-11-19","Avslutat":""},{"Arende":"FA-002","Omrade":"Eken","Typ":"El","Inkommet":"2026-11-08","Malfrist":"2026-11-13","Avslutat":""},{"Arende":"FA-003","Omrade":"Björken","Typ":"Värme","Inkommet":"2026-11-19","Malfrist":"2026-11-22","Avslutat":"2026-11-20"},{"Arende":"FA-004","Omrade":"Linden","Typ":"El","Inkommet":"2026-11-26","Malfrist":"2026-12-01","Avslutat":"2026-11-26"},{"Arende":"FA-005","Omrade":"Eken","Typ":"Värme","Inkommet":"2026-11-12","Malfrist":"2026-11-15","Avslutat":"2026-11-26"},{"Arende":"FA-006","Omrade":"Linden","Typ":"Övrigt","Inkommet":"2026-11-26","Malfrist":"2026-12-01","Avslutat":""},{"Arende":"FA-007","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-18","Malfrist":"2026-11-21","Avslutat":""},{"Arende":"FA-008","Omrade":"Eken","Typ":"Vatten","Inkommet":"2026-11-10","Malfrist":"2026-11-13","Avslutat":""},{"Arende":"FA-009","Omrade":"Björken","Typ":"Övrigt","Inkommet":"2026-11-06","Malfrist":"2026-11-11","Avslutat":""},{"Arende":"FA-010","Omrade":"Björken","Typ":"Övrigt","Inkommet":"2026-11-01","Malfrist":"2026-11-06","Avslutat":""},{"Arende":"FA-011","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-09","Malfrist":"2026-11-12","Avslutat":"2026-11-17"},{"Arende":"FA-012","Omrade":"Linden","Typ":"Övrigt","Inkommet":"2026-11-17","Malfrist":"2026-11-22","Avslutat":""},{"Arende":"FA-013","Omrade":"Björken","Typ":"Vatten","Inkommet":"2026-11-09","Malfrist":"2026-11-12","Avslutat":"2026-11-19"},{"Arende":"FA-014","Omrade":"Linden","Typ":"Övrigt","Inkommet":"2026-11-23","Malfrist":"2026-11-28","Avslutat":"2026-11-26"},{"Arende":"FA-015","Omrade":"Eken","Typ":"El","Inkommet":"2026-11-21","Malfrist":"2026-11-26","Avslutat":""},{"Arende":"FA-016","Omrade":"Eken","Typ":"Värme","Inkommet":"2026-11-18","Malfrist":"2026-11-21","Avslutat":""},{"Arende":"FA-017","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-24","Malfrist":"2026-11-27","Avslutat":"2026-11-24"},{"Arende":"FA-018","Omrade":"Eken","Typ":"Övrigt","Inkommet":"2026-11-20","Malfrist":"2026-11-25","Avslutat":"2026-11-30"},{"Arende":"FA-019","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-25","Malfrist":"2026-11-28","Avslutat":"2026-11-26"},{"Arende":"FA-020","Omrade":"Eken","Typ":"Vatten","Inkommet":"2026-11-22","Malfrist":"2026-11-25","Avslutat":"2026-11-26"},{"Arende":"FA-021","Omrade":"Björken","Typ":"Vatten","Inkommet":"2026-11-19","Malfrist":"2026-11-22","Avslutat":"2026-11-23"},{"Arende":"FA-022","Omrade":"Eken","Typ":"El","Inkommet":"2026-11-03","Malfrist":"2026-11-08","Avslutat":"2026-11-16"},{"Arende":"FA-023","Omrade":"Eken","Typ":"Värme","Inkommet":"2026-11-29","Malfrist":"2026-12-02","Avslutat":"2026-11-29"},{"Arende":"FA-024","Omrade":"Eken","Typ":"El","Inkommet":"2026-11-06","Malfrist":"2026-11-11","Avslutat":"2026-11-13"},{"Arende":"FA-025","Omrade":"Eken","Typ":"Vatten","Inkommet":"2026-11-17","Malfrist":"2026-11-20","Avslutat":""},{"Arende":"FA-026","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-20","Malfrist":"2026-11-23","Avslutat":""},{"Arende":"FA-027","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-26","Malfrist":"2026-11-29","Avslutat":"2026-11-26"},{"Arende":"FA-028","Omrade":"Björken","Typ":"Vatten","Inkommet":"2026-11-17","Malfrist":"2026-11-20","Avslutat":""},{"Arende":"FA-029","Omrade":"Eken","Typ":"El","Inkommet":"2026-11-05","Malfrist":"2026-11-10","Avslutat":""},{"Arende":"FA-030","Omrade":"Eken","Typ":"Övrigt","Inkommet":"2026-11-21","Malfrist":"2026-11-26","Avslutat":""},{"Arende":"FA-031","Omrade":"Linden","Typ":"Vatten","Inkommet":"2026-11-01","Malfrist":"2026-11-04","Avslutat":"2026-11-07"},{"Arende":"FA-032","Omrade":"Linden","Typ":"Övrigt","Inkommet":"2026-11-02","Malfrist":"2026-11-07","Avslutat":""},{"Arende":"FA-033","Omrade":"Linden","Typ":"Övrigt","Inkommet":"2026-11-16","Malfrist":"2026-11-21","Avslutat":"2026-11-28"},{"Arende":"FA-034","Omrade":"Linden","Typ":"Vatten","Inkommet":"2026-11-15","Malfrist":"2026-11-18","Avslutat":""},{"Arende":"FA-035","Omrade":"Björken","Typ":"Vatten","Inkommet":"2026-11-15","Malfrist":"2026-11-18","Avslutat":""},{"Arende":"FA-036","Omrade":"Linden","Typ":"Vatten","Inkommet":"2026-11-13","Malfrist":"2026-11-16","Avslutat":""},{"Arende":"FA-037","Omrade":"Linden","Typ":"Vatten","Inkommet":"2026-11-04","Malfrist":"2026-11-07","Avslutat":""},{"Arende":"FA-038","Omrade":"Eken","Typ":"Övrigt","Inkommet":"2026-11-22","Malfrist":"2026-11-27","Avslutat":""},{"Arende":"FA-039","Omrade":"Eken","Typ":"Värme","Inkommet":"2026-11-13","Malfrist":"2026-11-16","Avslutat":"2026-11-29"},{"Arende":"FA-040","Omrade":"Eken","Typ":"Vatten","Inkommet":"2026-11-11","Malfrist":"2026-11-14","Avslutat":"2026-11-13"},{"Arende":"FA-041","Omrade":"Eken","Typ":"Vatten","Inkommet":"2026-11-23","Malfrist":"2026-11-26","Avslutat":""},{"Arende":"FA-042","Omrade":"Eken","Typ":"Värme","Inkommet":"2026-11-02","Malfrist":"2026-11-05","Avslutat":"2026-11-25"},{"Arende":"FA-043","Omrade":"Linden","Typ":"El","Inkommet":"2026-11-13","Malfrist":"2026-11-18","Avslutat":"2026-11-15"},{"Arende":"FA-044","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-02","Malfrist":"2026-11-05","Avslutat":"2026-11-17"},{"Arende":"FA-045","Omrade":"Linden","Typ":"Övrigt","Inkommet":"2026-11-06","Malfrist":"2026-11-11","Avslutat":"2026-11-20"},{"Arende":"FA-046","Omrade":"Linden","Typ":"Vatten","Inkommet":"2026-11-20","Malfrist":"2026-11-23","Avslutat":"2026-11-24"},{"Arende":"FA-047","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-19","Malfrist":"2026-11-22","Avslutat":""},{"Arende":"FA-048","Omrade":"Eken","Typ":"Värme","Inkommet":"2026-11-10","Malfrist":"2026-11-13","Avslutat":"2026-11-25"},{"Arende":"FA-049","Omrade":"Linden","Typ":"Övrigt","Inkommet":"2026-11-09","Malfrist":"2026-11-14","Avslutat":"2026-11-18"},{"Arende":"FA-050","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-05","Malfrist":"2026-11-08","Avslutat":"2026-11-24"},{"Arende":"FA-051","Omrade":"Björken","Typ":"Värme","Inkommet":"2026-11-22","Malfrist":"2026-11-25","Avslutat":""},{"Arende":"FA-052","Omrade":"Björken","Typ":"Övrigt","Inkommet":"2026-11-14","Malfrist":"2026-11-19","Avslutat":"2026-11-21"},{"Arende":"FA-053","Omrade":"Linden","Typ":"Övrigt","Inkommet":"2026-11-09","Malfrist":"2026-11-14","Avslutat":""},{"Arende":"FA-054","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-29","Malfrist":"2026-12-02","Avslutat":"2026-11-29"},{"Arende":"FA-055","Omrade":"Björken","Typ":"Värme","Inkommet":"2026-11-30","Malfrist":"2026-12-03","Avslutat":"2026-11-30"},{"Arende":"FA-056","Omrade":"Eken","Typ":"Övrigt","Inkommet":"2026-11-22","Malfrist":"2026-11-27","Avslutat":"2026-11-29"},{"Arende":"FA-057","Omrade":"Björken","Typ":"Värme","Inkommet":"2026-11-12","Malfrist":"2026-11-15","Avslutat":""},{"Arende":"FA-058","Omrade":"Björken","Typ":"Övrigt","Inkommet":"2026-11-24","Malfrist":"2026-11-29","Avslutat":""},{"Arende":"FA-059","Omrade":"Björken","Typ":"El","Inkommet":"2026-11-22","Malfrist":"2026-11-27","Avslutat":"2026-11-25"},{"Arende":"FA-060","Omrade":"Björken","Typ":"Vatten","Inkommet":"2026-11-03","Malfrist":"2026-11-06","Avslutat":"2026-11-27"},{"Arende":"FA-061","Omrade":"Björken","Typ":"Vatten","Inkommet":"2026-11-16","Malfrist":"2026-11-19","Avslutat":"2026-11-23"},{"Arende":"FA-062","Omrade":"Björken","Typ":"Övrigt","Inkommet":"2026-11-17","Malfrist":"2026-11-22","Avslutat":"2026-11-19"},{"Arende":"FA-063","Omrade":"Björken","Typ":"El","Inkommet":"2026-11-11","Malfrist":"2026-11-16","Avslutat":"2026-11-25"},{"Arende":"FA-064","Omrade":"Linden","Typ":"Övrigt","Inkommet":"2026-11-11","Malfrist":"2026-11-16","Avslutat":""},{"Arende":"FA-065","Omrade":"Björken","Typ":"Värme","Inkommet":"2026-11-30","Malfrist":"2026-12-03","Avslutat":""},{"Arende":"FA-066","Omrade":"Björken","Typ":"Värme","Inkommet":"2026-11-02","Malfrist":"2026-11-05","Avslutat":"2026-11-16"},{"Arende":"FA-067","Omrade":"Linden","Typ":"Värme","Inkommet":"2026-11-26","Malfrist":"2026-11-29","Avslutat":"2026-11-27"},{"Arende":"FA-068","Omrade":"Eken","Typ":"El","Inkommet":"2026-11-12","Malfrist":"2026-11-17","Avslutat":"2026-11-15"},{"Arende":"FA-069","Omrade":"Eken","Typ":"El","Inkommet":"2026-11-12","Malfrist":"2026-11-17","Avslutat":"2026-11-12"},{"Arende":"FA-070","Omrade":"Eken","Typ":"Vatten","Inkommet":"2026-11-22","Malfrist":"2026-11-25","Avslutat":""},{"Arende":"FA-071","Omrade":"Linden","Typ":"Övrigt","Inkommet":"2026-11-06","Malfrist":"2026-11-11","Avslutat":"2026-11-21"},{"Arende":"FA-072","Omrade":"Björken","Typ":"El","Inkommet":"2026-11-01","Malfrist":"2026-11-06","Avslutat":"2026-11-07"}]</script>
+  <script src="power-bi.js" defer></script>
+</body>
+</html>
