@@ -27,21 +27,28 @@
       <h2>1. Se läget</h2>
       <p>I hela urvalet finns 28 försenade öppna ärenden. Eken / vatten och Linden / övrigt har flest försenade i urvalet, 4 ärenden vardera. Det är en signal att undersöka först, inte ett bevis på orsaken till kön.</p>
       <p id="demo-date">Avstämningsdatum: 30 november 2026.</p>
-      <div class="case-facts" id="bi-metrics" aria-live="polite">
+      <fieldset class="bi-filters">
+        <legend>Filtrera rapporten</legend>
+        <label>Område <select id="bi-area"><option value="">Alla områden</option><option>Björken</option><option>Eken</option><option>Linden</option></select></label>
+        <label>Ärendetyp <select id="bi-type"><option value="">Alla typer</option><option>Värme</option><option>Vatten</option><option>El</option><option>Övrigt</option></select></label>
+        <button id="bi-reset" type="button" class="bi-reset">Rensa filter</button>
+      </fieldset>
+      <div class="case-facts" id="bi-metrics">
         <div><strong id="bi-open">30</strong><span>Öppna ärenden</span></div>
         <div><strong id="bi-late">28</strong><span>Försenade öppna</span></div>
         <div><strong id="bi-rate">93%</strong><span>Andel försenade av öppna</span></div>
       </div>
+      <div class="bi-breakdown" id="bi-breakdown" hidden>
+        <h3>Försenade ärenden per område</h3>
+        <ul class="bi-bars" id="bi-bars"></ul>
+      </div>
+      <a class="text-action" href="#bi-priority">Se vilka ärenden som är mest försenade <span aria-hidden="true">↓</span></a>
     </section>
-    <section class="case-section" aria-describedby="demo-date">
+    <section class="case-section" id="bi-priority" aria-describedby="demo-date">
       <h2>2. Prioritera ärendena</h2>
       <p>Ett ärende räknas som försenat när det är öppet och målfristen har passerat. Listan visar de mest försenade först.</p>
-      <div class="bi-filters">
-        <label>Område <select id="bi-area"><option value="">Alla områden</option><option>Björken</option><option>Eken</option><option>Linden</option></select></label>
-        <label>Ärendetyp <select id="bi-type"><option value="">Alla typer</option><option>Värme</option><option>Vatten</option><option>El</option><option>Övrigt</option></select></label>
-      </div>
-      <p id="bi-empty" role="status" hidden>Inga försenade öppna ärenden i det här urvalet.</p>
-      <div class="bi-table-wrap" tabindex="0" role="region" aria-label="Prioriteringslista">
+      <p id="bi-result" role="status"></p>
+      <div class="bi-table-wrap" id="bi-table-wrap" tabindex="0" role="region" aria-label="Prioriteringslista" hidden>
         <table class="bi-table" id="bi-table">
           <caption>Högst upp: längst efter målfristen</caption>
           <thead><tr><th>Ärende</th><th>Område</th><th>Typ</th><th>Målfrist</th><th>Dagar sen</th></tr></thead>
