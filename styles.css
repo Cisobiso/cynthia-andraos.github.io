@@ -819,6 +819,7 @@ summary:focus-visible, select:focus-visible, .bi-table-wrap:focus-visible { outl
 .hero-actions .btn-primary { background: #322632; color: white; border-color: #322632; }
 .hero-actions .btn-primary:hover { background: #513950; }
 .hero-actions .text-action { color: #392637; }
+.hero-featured a:focus-visible { outline-color: #563759; }
 .hero-case {
   display: grid;
   grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
