@@ -40,6 +40,7 @@ function render() {
   document.getElementById("bi-open").textContent = open.length;
   document.getElementById("bi-late").textContent = overdue.length;
   document.getElementById("bi-rate").textContent = open.length ? Math.round(overdue.length * 100 / open.length) + "%" : "–";
+  document.getElementById("bi-filter-summary").textContent = "Ditt urval: " + open.length + " öppna, " + overdue.length + " försenade.";
   result.textContent = overdue.length ? overdue.length + " försenade av " + open.length + " öppna ärenden i urvalet." : "Inga försenade öppna ärenden i det här urvalet.";
   tableWrap.hidden = overdue.length === 0;
   renderBreakdown(overdue);

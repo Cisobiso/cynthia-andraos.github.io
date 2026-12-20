@@ -27,6 +27,7 @@
       <h2>1. Se läget</h2>
       <p>I hela urvalet finns 28 försenade öppna ärenden. Eken / vatten och Linden / övrigt har flest försenade i urvalet, 4 ärenden vardera. Det är en signal att undersöka först, inte ett bevis på orsaken till kön.</p>
       <p id="demo-date">Avstämningsdatum: 30 november 2026.</p>
+      <p id="bi-filter-summary" role="status"></p>
       <fieldset class="bi-filters">
         <legend>Filtrera rapporten</legend>
         <label>Område <select id="bi-area"><option value="">Alla områden</option><option>Björken</option><option>Eken</option><option>Linden</option></select></label>
@@ -47,7 +48,7 @@
     <section class="case-section" id="bi-priority" aria-describedby="demo-date">
       <h2>2. Prioritera ärendena</h2>
       <p>Ett ärende räknas som försenat när det är öppet och målfristen har passerat. Listan visar de mest försenade först.</p>
-      <p id="bi-result" role="status"></p>
+      <p id="bi-result"></p>
       <div class="bi-table-wrap" id="bi-table-wrap" tabindex="0" role="region" aria-label="Prioriteringslista" hidden>
         <table class="bi-table" id="bi-table">
           <caption>Högst upp: längst efter målfristen</caption>
