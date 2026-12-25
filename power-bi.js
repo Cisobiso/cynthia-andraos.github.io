@@ -34,6 +34,20 @@ function renderBreakdown(overdue) {
   breakdown.hidden = false;
 }
 const body = table.querySelector("tbody");
+const scrollHint = document.getElementById("bi-scroll-hint");
+function updateScrollHint() {
+  const overflow = !tableWrap.hidden && tableWrap.scrollWidth > tableWrap.clientWidth;
+  scrollHint.hidden = !overflow;
+  if (overflow) {
+    tableWrap.setAttribute("aria-describedby", scrollHint.id);
+  } else {
+    tableWrap.removeAttribute("aria-describedby");
+  }
+}
+const resizeObserver = new ResizeObserver(updateScrollHint);
+resizeObserver.observe(tableWrap);
+resizeObserver.observe(table);
+
 function render() {
   const open = rows.filter(r => !r.Avslutat && (!area.value || r.Omrade === area.value) && (!type.value || r.Typ === type.value));
   const overdue = open.filter(r => r.Malfrist < asOf).sort((a,b) => a.Malfrist.localeCompare(b.Malfrist) || a.Arende.localeCompare(b.Arende));
@@ -56,6 +70,7 @@ function render() {
     output.append(row);
   }
   body.replaceChildren(output);
+  updateScrollHint();
 }
 area.addEventListener("change", render);
 type.addEventListener("change", render);
